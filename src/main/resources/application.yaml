@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: JsonView
+
+  datasource:
+    url: jdbc:postgresql://localhost:5435/order_second_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  error:
+    include-message: always
+    include-binding-errors: always
+
+logging:
+  level:
+    ru.itk.jsonview: DEBUG
+    org.springframework.web: INFO
+    org.hibernate: ERROR
